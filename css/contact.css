@@ -1,0 +1,98 @@
+
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    width: 100%;
+    margin: 70px auto 0px;
+    padding: 70px 20px;
+    background-color: #f0f0f0;
+    color: #141414;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 5% 100%, 0 100%);
+}
+
+.quick-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 50px;
+}
+
+.option{
+    margin: 5px 0px;
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+
+.option:hover{
+    transform: translateX(-5px);
+}
+
+
+.callback-form-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    margin: 0px auto;
+    padding: 70px 20px 50px;
+}
+
+.quick-contact-form {
+    padding: 20px;
+    background-color: #1f1f1f;
+}
+
+.form-row{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form-row input, .form-row select, .form-row textarea{
+    width: 100%;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border: 0.5px solid #141414;
+}
+
+.submit-button{
+    margin:  20px 0px;
+    padding: 10px 20px;
+    background-color: #243e83;
+    color: #ffffff;
+}
+
+@media (max-width: 750px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin: 80px auto 20px;
+        padding: 40px 10px;
+        clip-path: polygon(0 0, 100% 0, 100% 90%, 85% 100%, 5% 100%, 0 100%);
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .callback-form-container {
+        grid-template-columns: 1fr;
+        padding: 40px 25px 30px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .option {
+        padding: 8px 10px;
+        font-size: 1rem;
+    }
+
+    .form-row input, .form-row select, .form-row textarea {
+        font-size: 0.95rem;
+        padding: 8px;
+    }
+}

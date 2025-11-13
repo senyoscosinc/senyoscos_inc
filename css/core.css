@@ -1,0 +1,217 @@
+/* Core CSS File */
+/* Font Faces */
+@font-face {
+    font-family: "Quick Sand";
+    src: url(../assets/fonts/Quicksand-Regular.otf) format("opentype"),;
+}
+
+@font-face {
+    font-family: "Salaryman";
+    src: url("../assets/fonts/SALARYMA.ttf") format("opentype");
+}
+
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css');
+
+
+/* Global Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Quick Sand";
+    background: #141414;
+    background-attachment: local;
+    color: #f0f0f0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+button {
+    margin: 20px 0px;
+    padding: 10px 20px;
+    background-color: #141414;
+    border: none;
+    color: #f0f0f0;
+    font-family: "Quick Sand";
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #1565c0;
+}
+
+button:disabled {
+    background-color: #555;
+    cursor: not-allowed;
+}
+.cta-btn {
+    width: 300px;
+    margin: 10px auto;
+    background-color: #1565c0;
+}
+
+h2, h3, h4, h5, h6 {
+    margin: 0;
+    padding: 0;
+    font-family: "Quick Sand";
+}
+
+h1{
+    margin: 0;
+    padding: 0;
+    font-size: 5rem;
+    font-family: "Salaryman";
+}
+
+h2{
+    font-size: 1.5rem;
+}
+
+p {
+    line-height: 1.6;
+    font-size: 1.2rem;
+}
+
+input {
+    font-family: "Quick Sand";
+    border: none;
+    outline: none;
+}
+
+input::placeholder {
+    font-size: 1.2rem;
+    font-family: "Quick Sand";
+}
+
+@media screen and (max-width: 699px) {
+    h1{
+        font-size: 2rem;
+    }
+}
+
+@media screen and (min-width: 700px) and (max-width: 800px) {
+    h1{
+        font-size: 4rem;
+    }
+}
+
+img{object-fit: cover;}
+
+.section-alt-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin: 0px auto;
+    padding: 50px 20px;
+    background-color: #141414;
+    color: #f0f0f0;
+}
+.section-alt-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    margin: 0px auto;
+    padding: 50px 20px;
+    background-color: #1f1f1f;
+    color: #f0f0f0;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    text-align: center;
+}
+.header h1{
+    color: #f0f0f0;
+}
+
+.section-cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+
+@media screen and (max-width: 600px) {
+    .section-cards{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (min-width: 601px) and (max-width: 900px) {
+    .section-cards{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.carousel {
+    display: flex;
+    overflow-x: scroll;
+    scroll-snap-type: mandatory;
+    gap: 20px;
+    width: 100%;
+}
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.three-col-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+@media screen and (max-width: 700px) {
+    .three-col-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+.grid-card-alt-1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    background-color: #f0f0f0;
+    color: #141414;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.grid-card-img-container{
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+}
+
+.grid-card-img-container img{
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease-in-out;
+}
+
+.grid-card-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.grid-card-stamp{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}

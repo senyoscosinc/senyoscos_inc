@@ -1,0 +1,12 @@
+.hero {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    height: auto;
+    width: 100%;
+    margin: 70px auto 0px;
+    padding: 70px 20px 20px;
+    background-color: #f0f0f0;
+    color: #141414;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 5% 100%, 0 100%);
+}

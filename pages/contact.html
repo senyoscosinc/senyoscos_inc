@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Your central command for digital transformation. Access our live quote configurator, explore item-cards, and manage your project journey with Senyosco's comprehensive dashboard." />
+    <!-- Title & Icon -->
+    <title>Senyosco's Inc - Homepage</title>
+    <link rel="icon" href="../assets/images/logo.png">
+    <!-- Styleshet -->
+    <link rel="stylesheet" href="../css/core.css">
+    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body class="bg-slate-900 text-white overflow-x-hidden">
+    <!-- Navigation Header -->
+    <nav id="navbar">
+        <!-- Logo -->
+        <div class="logo-side">
+            <img src="../assets/images/logo.png"  alt="senyoscos logo" />
+            <span>Senyosco's Inc.</span>
+        </div>
+        
+        <!-- Desktop Navigation -->
+        <div class="navlinks">
+            <a href="home.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About</a>
+        </div>
+        <div style="display: flex; gap: 10px; align-items: center;">
+            <a href="contact.html" class="get-started-desk">Get Started</a>
+            <!-- Mobile Menu Button -->
+            <button class="nav-toggle" id="mobile-menu-btn">Menu</button>
+        </div>
+        
+
+        <!-- Mobile Navigation Menu -->
+        <div class="overlay"></div>
+        <div class="nav-menu" id="navMenu">
+            <div class="nav-header">
+                <button class="close-btn" id="closeBtn">Close</button>
+            </div>
+            <div class="nav-menu-content">
+                <h2><a href="home.html">Home</a></h2>
+                <h2><a href="services.html">Services</a></h2>
+                <h2><a href="projects.html">Projects</a></h2>
+                <h2><a href="about.html">About</a></h2>
+            </div>
+            <a href="contact.html" class="get-started-mobile">Get Started</a>
+        </div>
+        <script src="../js/nav_script.js"></script>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div>
+            <h1>Let's Build Something Amazing Together!</h1>
+            <p>Ready to transform your vision into reality? Choose your preferred way to connect with our team of digital architects.</p>
+            <div class="quick-options">
+            <div class="option">
+                <h3>Give Us A Call</h3>
+                <p>+233 (0) 123 456 789</p>
+            </div>
+            <div class="option">
+                <h3>Send Us A Message</h3>
+                <a href="https://wa.me/123456789" target="_blank"><p>+233 (0) 123 456 789</p></a>
+            </div>
+            <div class="option">
+                <h3>Send Us An Email</h3>
+                <a href="mailto:senyoscosinc@gmail.com"><p>senyoscosinc@gmail.com</p></a>
+            </div>
+            <div class="option">
+                <h3>Find Us</h3>    
+                <p>123 Main Street, Accra, Ghana</p>
+            </div>
+        </div>
+        </div>
+        <form id="quick-contact-form">
+            <div class="form-row">
+                <label for="quick-name">Full Name *</label>
+                <input type="text" id="quick-name" name="name" required />
+            </div>
+            <div class="form-row">
+                <label for="quick-email">Email Address *</label>
+                <input type="email" id="quick-email" name="email" required />
+            </div>
+            <div class="form-row">
+                <label for="quick-company">Company</label>
+                <input type="text" id="quick-company" name="company" />
+            </div>
+            <div class="form-row">
+                <label for="quick-subject">Subject *</label>
+                <select id="quick-subject" name="subject" required>
+                    <option value>Select a topic</option>
+                    <option value="development">Website Development</option>
+                    <option value="quote">Custom Web App Development</option>
+                    <option value="consultation">E-Commerce Platform Development</option>
+                    <option value="design">Mobile App Development</option>
+                    <option value="support">Maintenance & Support</option>
+                    <option value="seo">Consultation</option>
+                    <option value="partnership">Partnership</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="quick-message">Message *</label>
+                <textarea id="quick-message" name="message" rows="4" required placeholder="Tell us about your project or question..."></textarea>
+            </div>
+
+            <div>
+                <input type="checkbox" id="quick-privacy" name="privacy" required />
+                <label for="quick-privacy">
+                    I agree to the <a href="javascript:void(0)">Privacy Policy</a> and <a href="javascript:void(0)">Terms of Service</a>
+                </label>
+            </div>
+
+            <button type="submit" class="submit-button">
+                <span>Send Message</span>
+            </button>
+            <p>Need a quick price quote for your upcoming project? Check out our quote machine.</p>
+        </form>
+        
+    </section>
+
+    <!-- Quick Contact Form -->
+    <div class="section-alt-1">
+    </div>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <div class="quick-links">
+                <h3>Quick Links</h3>
+                <a href="homepage.html">Home</a>
+                <a href="services_page.html">Services</a>
+                <a href="projects_page.html">Projects</a>
+                <a href="about_page.html">About</a>
+                <a href="contact_page.html">Contact</a>
+            </div>
+            <div class="social-links">
+                <h3>Follow Us</h3>
+                <a href="#" aria-label="Facebook">Facebook</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="Instagram">Instagram</a>
+            </div>
+            <div class="contact-info">
+                <h3>Contact Us</h3>
+                <p>Email: <a href="mailto:info@senyosco.com">info@senyosco.com</a></p>
+                <p>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                <p>Address: 123 Innovation Drive, Tech City, TX</p>
+            </div>
+            <div class="legal">
+                <h3>Legal</h3>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+        <h1>SENYOSCO'S INC</h1>
+        <p>© 2025 Senyosco's Inc. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
