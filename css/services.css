@@ -1,29 +1,4 @@
 
-.hero {
-    display: flex;
-    flex-direction: column;
-    gap: 50px;
-    height: auto;
-    width: 100%;
-    margin: 70px auto 0px;
-    padding: 70px 20px 20px;
-    background-color: #f0f0f0;
-    color: #141414;
-    clip-path: polygon(0 0, 100% 0, 100% 85%, 85% 100%, 5% 100%, 0 100%);
-}
-.hero-header p {
-    width: 60%;
-}
-.hero img {
-    height: 400px;
-    width: 100%;
-}
-.stats-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    margin: 50px auto;
-}
 .stat-card {
     display: flex;
     flex-direction: column;
@@ -37,18 +12,9 @@
     .hero-header p {width: 100%;}
 }
 @media screen and (max-width: 800px) {
-    .hero {clip-path: polygon(0 0, 100% 0, 100% 90%, 85% 100%, 5% 100%, 0 100%);}
     .stat-card {padding: 10px;}
 }
 
-
-.service-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    width: 100%;
-    padding: 50px 20px;
-}
 .service-title {
     display: flex;
     justify-content: space-between;
@@ -61,6 +27,7 @@
     align-items: center;
     gap: 100px;
 }
+.service-header h2 {font-size: 1.5rem;}
 .drp-dwn-btn {
     padding: 20px;
     border-radius: 50%;
@@ -77,25 +44,22 @@
 @media screen and (max-width: 600px) {
     .service-title {padding: 10px 20px;}
     .service-header {gap: 30px;}
+    .drp-dwn-btn {display: none;}
 }
 
-.comparison-matrix {
+.section-alt-2 table {
     width: 100%;
-    padding: 50px 20px;
-}
-.comparison-matrix table {
-    width: 100%;
-    margin: 50px auto;
-    background-color: #1f1f1f;
+    margin: 30px auto;
+    background-color: #141414;
 }
 tr {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 10px;
-    padding: 20px;
+    padding: 20px 0px;
     text-align: center;
-    border-bottom: 0.5px solid #1f1f1f;
+    border-bottom: 0.5px solid #141414;
 }
 tbody {
-    background-color: #141414;
+    background-color: #1f1f1f;
 }

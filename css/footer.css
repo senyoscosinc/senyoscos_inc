@@ -1,5 +1,4 @@
 /* Footer Stylesheet */
-
 footer {
     width: 100%;
     margin: 0px auto;
@@ -7,53 +6,65 @@ footer {
     background-color: #a7c400;
     color: #141414;
 }
-
 .footer-links {
     display: flex;
     gap: 50px;
     width: 100%;
     padding-bottom: 50px;
-    border-bottom: 0.5px solid rgba(255, 255, 255, 0.2);
+    border-bottom: 0.5px solid #141414;
 }
-
 .footer-links div {
     display: flex;
     flex-direction: column;
     gap: 5px;
-    width: 180px;
+    padding: 20px 10px;
 }
-
-.footer-links a{
+.footer-links a {
     color: #141414;
     text-decoration: none;
 }
-
-.footer-links a:hover {
-    text-decoration: underline;
-}
-
+.footer-links a:hover {text-decoration: underline;}
 footer h1 {
     margin: 50px 0px;
-    font-size: 5rem;
+    font-size: 5.5rem;
     font-weight: bolder;
     color: #809120;
     text-align: left;
 }
-
 footer p {
     text-align: left;
-    margin-top: 10px;
+    margin: 0px;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 600px) {
     footer h1 {
         font-size: 3rem;
+        line-height: 50px;
+        text-align: center;
     }
+    .footer-links {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 30px;
+    }
+    .footer-links div {
+        width: 80%;
+        margin: 20px auto;
+        padding: 0px;
+        text-align: center;
+    }
+    .footer-links a {text-align: center;}
+    .footer-links p {
+        margin: 0px;
+        text-align: center;
+    }
+    
+}
 
+@media screen and (min-width: 601px) and (max-width: 800px) {
     .footer-links {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
         gap: 30px;
     }
-    
 }
