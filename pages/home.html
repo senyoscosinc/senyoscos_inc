@@ -13,46 +13,50 @@
     <link rel="stylesheet" href="../css/nav.css">
     <link rel="stylesheet" href="../css/home.css">
     <link rel="stylesheet" href="../css/footer.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
     <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 
 </head>
 <body>
     <!-- Navigation Header -->
     <nav id="navbar">
-        <!-- Logo -->
-        <div class="logo-side">
-            <img src="../assets/images/logo.png"  alt="senyoscos logo" />
-            <span>Senyosco's Inc.</span>
-        </div>
-        
-        <!-- Desktop Navigation -->
-        <div class="navlinks">
-            <a href="home.html">Home</a>
-            <a href="services.html">Services</a>
-            <a href="projects.html">Projects</a>
-            <a href="about.html">About</a>
-        </div>
-        <div style="display: flex; gap: 10px; align-items: center;">
-            <a href="contact.html" class="get-started-desk">Get Started</a>
-            <!-- Mobile Menu Button -->
-            <button class="nav-toggle" id="mobile-menu-btn">Menu</button>
-        </div>
-        
+        <div class="navbar">
+            <!-- Logo -->
+            <div class="logo-side">
+                <img src="../assets/images/logo.png"  alt="senyoscos logo" />
+                <span>Senyosco's Inc.</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="navlinks">
+                <a href="home.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <a href="contact.html" class="get-started-desk">Get Started</a>
+                <!-- Mobile Menu Button -->
+                <button class="nav-toggle" id="mobile-menu-btn"><i class="fi fi-rr-menu-burger"></i></button>
+            </div>
+            
 
-        <!-- Mobile Navigation Menu -->
-        <div class="overlay"></div>
-        <div class="nav-menu" id="navMenu">
-            <div class="nav-header">
-                <button class="close-btn" id="closeBtn">Close</button>
+            <!-- Mobile Navigation Menu -->
+            <div class="overlay"></div>
+            <div class="nav-menu" id="navMenu">
+                <div class="nav-header">
+                    <button class="close-btn" id="closeBtn"><i class="fi fi-rr-circle-xmark"></i></button>
+                </div>
+                <div class="nav-menu-content">
+                    <h1><a href="home.html">Home</a></h1>
+                    <h1><a href="services.html">Services</a></h1>
+                    <h1><a href="projects.html">Projects</a></h1>
+                    <h1><a href="about.html">About</a></h1>
+                </div>
+                <a href="contact.html" class="get-started-mobile">Get Started</a>
             </div>
-            <div class="nav-menu-content">
-                <h1><a href="home.html">Home</a></h1>
-                <h1><a href="services.html">Services</a></h1>
-                <h1><a href="projects.html">Projects</a></h1>
-                <h1><a href="about.html">About</a></h1>
-            </div>
-            <a href="contact.html" class="get-started-mobile">Get Started</a>
         </div>
+        
         <script src="../js/nav_script.js"></script>
     </nav>
     
@@ -60,8 +64,8 @@
     <div class="hero">
         <!-- Hero Header -->
         <div class="hero-header">
-            <h1>THE NEW WAVE OF DIGITAL DISRUPTION</h1>
-            <p>At Senyosco's Inc., we craft cutting-edge software solutions and high-value digital products that inspire innovation, enhance efficiency, and drive meaningful transformation. Explore our diverse service stacks and experience technology tailored to your success.</p>
+            <h1>DIGITAL SOLUTIONS ENGINEERED TO SCALE</h1>
+            <p>We craft cutting-edge digital solutions that inspires innovation, enhances efficiency, and drives meaningful transformation for your business</p>
         </div>
         <!-- Hero Img -->
         <img src="../assets/images/pexels-jplenio.jpg" alt="">
@@ -72,49 +76,33 @@
         <!-- Service Stacks Header -->
         <div class="header">
             <h1>SERVICE STACKS FOR THE EVOLVING DIGITAL LANDSCAPE</h1>
+            <p>From user-centric applications to robust backend systems, we provide a full suite of engineering services to build, integrate, and scale your digital prescence.</p>
         </div>
         <div class="section-cards">
             <div class="item-card">
                 <div class="item-card-header">
                     <h1>01</h1>
                 </div>
-                <h2>Custom Websites, Web Apps & Mobile Apps</h2>
-                <p>Tailored software solutions built from the ground up to meet your unique business requirements.</p>
+                <h2>Custom Web & Mobile Development</h2>
+                <p>Beautifully crafted, intuitive, and high-performance applications that engage users and represent your brand flawlessly on any device.</p>
                 <button>Learn More</button>
             </div>
             <div class="item-card">
                 <div class="item-card-header">
                     <h1>02</h1>
                 </div>
-                <h2>Digital Strategy & SEO</h2>
-                <p>Enhancing your online visibility and digital impact through targeted strategies and performance analytics.</p>
+                <h2>Enterprise Software Solutions</h2>
+                <p>Build the operational backbone of your business. We develop secure, scalable, and integrated systems that automate complex processes and provide critical business intelligence.</p>
                 <button>Learn More</button>
             </div>
             <div class="item-card">
                 <div class="item-card-header">
                     <h1>03</h1>
                 </div>
-                <h2>Maintenance & Support</h2>
-                <p>Comprehensive maintenance and support service to keep your applications running smoothly.</p>
+                <h2>Strategic Digital Consulting</h2>
+                <p>Your vision, our roadmap. We partner with you to analyze your challenges, define your technology strategy, and architect a solution designed for long-term growth and adaptability.</p>
                 <button>Learn More</button>
             </div>
-            <div class="item-card">
-                <div class="item-card-header">
-                    <h1>04</h1>
-                </div>
-                <h2>System Integration</h2>
-                <p>Seamlessly connect your existing systems and third-party services for unified operations.</p>
-                <button>Learn More</button>
-            </div>
-            <div class="item-card">
-                <div class="item-card-header">
-                    <h1>05</h1>
-                </div>
-                <h2>E-Commerce Development</h2>
-                <p>Helping businesses establish a strong online presence and boost sales through tailored e-commerce solutions.</p>
-                <button>Learn More</button>
-            </div>
-            
         </div>
     </div>
 

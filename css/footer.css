@@ -5,6 +5,8 @@ footer {
     padding: 50px 20px;
     background-color: #a7c400;
     color: #141414;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
 }
 .footer-links {
     display: flex;

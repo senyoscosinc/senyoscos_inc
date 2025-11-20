@@ -1,31 +1,5 @@
 /* Service Stacks Section */
-.item-card {
-    height: 450px;
-    padding: 20px;
-    background-color: #f0f0f0;
-    color: #141414;
-    transition: all 0.2s ease-in-out;
-}
-.item-card:hover {
-    background-color: #a7c400;
-    transform: translateY(-10px);
-}
-.item-card:hover h1 {color: #f0f0f0;}
-.item-card:hover .item-card-header {border-bottom: 0.5px solid #f0f0f0;}
-.item-card-header {
-    border-bottom: 0.5px solid #c7c7c7;
-    margin-bottom: 20px;
-    padding-bottom: 10px;
-}
-.item-card-header h1 {color: #bebebe;}
-.item-card h2 {height: 60px;}
-.item-card p {height: 120px;}
 
-@media screen and (max-width: 650px) {
-    .item-card {height: auto;}
-    .item-card h2 {height: auto;}
-    .item-card p {height: auto;}
-}
 
 /* Featured projects section */
 /* Carousel wrapper - horizontal scroll track */

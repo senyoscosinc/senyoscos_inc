@@ -18,40 +18,43 @@
 <body class="bg-slate-900 text-white overflow-x-hidden">
     <!-- Navigation Header -->
     <nav id="navbar">
-        <!-- Logo -->
-        <div class="logo-side">
-            <img src="../assets/images/logo.png"  alt="senyoscos logo" />
-            <span>Senyosco's Inc.</span>
-        </div>
-        
-        <!-- Desktop Navigation -->
-        <div class="navlinks">
-            <a href="home.html">Home</a>
-            <a href="services.html">Services</a>
-            <a href="projects.html">Projects</a>
-            <a href="about.html">About</a>
-        </div>
-        <div style="display: flex; gap: 10px; align-items: center;">
-            <a href="contact.html" class="get-started-desk">Get Started</a>
-            <!-- Mobile Menu Button -->
-            <button class="nav-toggle" id="mobile-menu-btn">Menu</button>
-        </div>
-        
+        <div class="navbar">
+            <!-- Logo -->
+            <div class="logo-side">
+                <img src="../assets/images/logo.png"  alt="senyoscos logo" />
+                <span>Senyosco's Inc.</span>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <div class="navlinks">
+                <a href="home.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="about.html">About</a>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <a href="contact.html" class="get-started-desk">Get Started</a>
+                <!-- Mobile Menu Button -->
+                <button class="nav-toggle" id="mobile-menu-btn">Menu</button>
+            </div>
+            
 
-        <!-- Mobile Navigation Menu -->
-        <div class="overlay"></div>
-        <div class="nav-menu" id="navMenu">
-            <div class="nav-header">
-                <button class="close-btn" id="closeBtn">Close</button>
+            <!-- Mobile Navigation Menu -->
+            <div class="overlay"></div>
+            <div class="nav-menu" id="navMenu">
+                <div class="nav-header">
+                    <button class="close-btn" id="closeBtn">Close</button>
+                </div>
+                <div class="nav-menu-content">
+                    <h1><a href="home.html">Home</a></h1>
+                    <h1><a href="services.html">Services</a></h1>
+                    <h1><a href="projects.html">Projects</a></h1>
+                    <h1><a href="about.html">About</a></h1>
+                </div>
+                <a href="contact.html" class="get-started-mobile">Get Started</a>
             </div>
-            <div class="nav-menu-content">
-                <h1><a href="home.html">Home</a></h1>
-                <h1><a href="services.html">Services</a></h1>
-                <h1><a href="projects.html">Projects</a></h1>
-                <h1><a href="about.html">About</a></h1>
-            </div>
-            <a href="contact.html" class="get-started-mobile">Get Started</a>
         </div>
+        
         <script src="../js/nav_script.js"></script>
     </nav>
 
