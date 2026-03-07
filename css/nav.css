@@ -1,3 +1,6 @@
+/* Core CSS import */
+@import url("core.css");
+
 /* Popup bounce animation */
 @keyframes popupBounce {
     0% {
@@ -17,31 +20,30 @@
 nav {
     position: sticky;
     top: 0;
-    left: 0;                /* anchor to left edge */
+    left: 0;
     right: 0;
     width: 100%;
     max-width: 100vw;
+    padding-top: 2.5px;
     z-index: 1000;
-    background-color: #141414;
+    background-color: var(--background-color);
 }
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    max-width: 100vw;       /* prevent it growing beyond viewport */
-    padding: 20px;
-    background-color: #f0f0f0;
-    color: #141414;
-    
-    box-sizing: border-box; /* ensure padding is included in width */
+    max-width: 100vw;                                 /* prevent it growing beyond viewport */
+    padding: 7.5px 20px;
+    background-color: var(--secondary-color);
+    color: var(--background-color);
     border-bottom: 0.5px solid #ccc;
-    border-top-left-radius: 20px;
-    border-top-right-radius: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
 }
 
 @media (max-width: 768px) {
-    .navbar {padding: 5px 10px;}
+    .navbar {padding: 0px 10px;}
 }
 
 .logo-side {
@@ -50,8 +52,9 @@ nav {
     gap: 10px;
 }
 .logo-side img {
-    height: 40px;
+    height: 30px;
     width: auto;
+    border-radius: 5px;
 }
 .navlinks {
     display: flex;
@@ -60,25 +63,29 @@ nav {
 }
 .navlinks a {
     text-decoration: none;
-    color: #141414;
-    font-size: 1rem;
+    color: var(--background-color);
+    font-size: 2rem;
 }
 .navlinks a:hover {
     cursor: pointer;
-    text-decoration: underline;
+    color: var(--primary-color);
+    text-decoration: underline var(--primary-color);
 }
 .get-started-desk {
     padding: 10px 20px;
-    background-color: #a7c400;
-    color: #141414;
+    background-color: var(--primary-color);
+    border-radius: 5px;
+    color: var(--background-color);
+    font-size: 2rem;
+    transition: all 0.3s ease;
 }
 .get-started-desk:hover {
     cursor: pointer;
-    background-color: #8fb300;
+    background-color: var(--accent-color);
     transform: scale(1.1);
 }
 .nav-toggle {
-    padding: 10px 20px;
+    padding: 0px 20px;
     background-color: transparent;
     color: #141414;
     font-size: 1.7rem;
@@ -114,18 +121,19 @@ nav {
 .nav-menu {
     position: fixed;
     top: 50%;
-    left: 50%;           /* keep off-canvas initially */
+    left: 50%;
     display: flex;
     flex-direction: column;
-    width: 95%;
-    height: 90vh;
+    width: 90%;
+    height: 85vh;
     padding: 10px;
-    background-color: #a7c400;
+    background-color: var(--primary-color);
+    border-radius: 10px;
     box-shadow: -2px 0 8px rgba(0, 0, 0, 0.2);
-    border-radius: 20px;
     transform: translateX(-50%) translateY(-50%) scale(0.5);
     z-index: 1002;
     opacity: 0;
+    pointer-events: none;
 }
 /* Animate in */
 .nav-menu.active {
@@ -137,7 +145,7 @@ nav {
     display: flex;
     justify-content: flex-end;
     padding: 10px 0;
-    border-bottom: 0.5px solid #f0f0f0;
+    border-bottom: 0.5px solid var(--background-color);
 }
 .close-btn {
     align-self: flex-end;
@@ -145,7 +153,8 @@ nav {
     background: none;
     border: none;
     cursor: pointer;
-    font-size: 1.7rem;
+    font-size: 2rem;
+    color: var(--background-color);
 }
 .nav-menu-content {
     display: flex;
@@ -168,14 +177,16 @@ nav {
     .nav-menu-content a {
     font-size: 3rem;
     color: #141414;
-}
+    }
 }
 
 .get-started-mobile {
     width: 100%;
     margin-top: 40px;
     padding: 10px 20px;
-    background-color: #141414;
-    color: #f0f0f0;
+    background-color: var(--background-color);
+    border-radius: 5px;
+    color: var(--secondary-color);
     text-align: center;
+    font-size: 2rem;
 }

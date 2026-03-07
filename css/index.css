@@ -1,3 +1,5 @@
+@import url("core.css");
+
 body::-webkit-scrollbar {
     display: none;
 }
@@ -6,15 +8,31 @@ body {
     font-weight: lighter;
 }
 
+.progress-bar {
+    height: 15px;
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 30px;
+    background-color: #202020;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 30px;
+    background-color: var(--primary-color);
+    transition: width 0.2s;
+}
+
 /* From Uiverse.io by PhyoTP */ 
 .socket {
-  width: 500px;
-  height: 400px;
-  margin: 50px auto;
+    width: 500px;
+    height: 400px;
+    margin: 50px auto;
 }
 
 .hex-brick {
-  background: #8fb300;
+  background: var(--primary-color);
   width: 30px;
   height: 17px;
   position: absolute;
@@ -328,7 +346,7 @@ body {
 
 @keyframes fade00 {
   0% {
-    background: #8fb300;
+    background: var(--primary-color);
   }
 
   50% {
@@ -336,6 +354,6 @@ body {
   }
 
   100% {
-    background: #8fb300;
+    background: var(--primary-color);
   }
 }

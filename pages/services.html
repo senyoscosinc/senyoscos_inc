@@ -6,14 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Your central command for digital transformation. Access our live quote configurator, explore item-cards, and manage your project journey with Senyosco's comprehensive dashboard." />
     <!-- Title & Icon -->
-    <title>Senyosco's Inc - Homepage</title>
+    <title>Our Services - Senyosco's Inc</title>
     <link rel="icon" href="../assets/images/logo.png">
-    <!-- Styleshet -->
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="../css/core.css">
     <link rel="stylesheet" href="../css/nav.css">
     <link rel="stylesheet" href="../css/services.css">
     <link rel="stylesheet" href="../css/footer.css">
     <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <style>
+        .service { border-bottom: 1px solid rgba(0,0,0,0.06); padding: 1rem 0; }
+        .service-toggle { display:flex; align-items:center; justify-content:space-between; width:100%; background:transparent; border:0; padding:0; cursor:pointer; text-align:left }
+        .service-toggle .section-list { display:flex; gap:1rem; align-items:center }
+        .service-toggle h1 { margin:0; font-size:1.1rem; color:#666 }
+        .service-toggle h2 { margin:0; font-size:1.125rem }
+        .service-details { margin-top:.75rem; color:#333; line-height:1.5; max-height:0; overflow:hidden; transition: max-height .32s ease, opacity .25s ease; opacity:0 }
+        .service-details.open { opacity:1; max-height:480px }
+        .chev { font-weight:700; transform:rotate(0deg); transition: transform .25s ease }
+        .chev.open { transform:rotate(45deg) }
+    </style>
 </head>
 <body>
     <!-- Navigation Header -->
@@ -63,18 +74,18 @@
         <div class="hero-header">
             <h1>OUR SERVICE ECOSYSTEM TAILORED TO FIT YOUR BUSINESS MODEL</h1>
             <p>
-                Explore our comprehensive software development services through interactive demonstrations. 
+                Explore our comprehensive software development services. 
                 From concept to deployment, we architect solutions that scale with your vision.
             </p>
         </div>
         <img src="../assets/images/pexels-alp-mmiy.jpg" alt="">
         <div class="hero-feature">
             <div class="stat-card">
-                <h1>5</h1>
-                <p>Core Services</p>
+                <h1>3</h1>
+                <p>Core Service Stacks</p>
             </div>
             <div class="stat-card">
-                <h1>98%</h1>
+                <h1>100%</h1>
                 <p>Client Satisfaction</p>
             </div>
             <div class="stat-card">
@@ -88,54 +99,66 @@
             <h1>WHAT WE OFFER</h1>
         </div>
         <div class="service">
-            <div class="service-title">
-                <div class="service-header">
-                    <h1>01</h1>
-                    <h2>Custom Sofware Development</h2>
+            <button class="service-toggle" aria-expanded="false">
+                <div class="section-list">
+                    <div class="list-item">
+                        <h1>01</h1>
+                        <h2>Custom Web & Mobile Development</h2>
+                    </div>
                 </div>
-                <button class="drp-dwn-btn"></button>
+                <div class="chev" aria-hidden="true">+</div>
+            </button>
+            <div class="service-details" id="svc-1" aria-hidden="true">
+                <p>We build performant, accessible web and mobile applications tailored to your users. Our teams ship production-ready code, CI/CD pipelines, and monitoring so your product scales reliably. Choose us to reduce time-to-market, lower long-term maintenance cost, and deliver delightful user experiences that increase conversion.</p>
+                <ul>
+                    <li>Native & cross-platform mobile apps</li>
+                    <li>Progressive Web Apps (PWA)</li>
+                    <li>Responsive, accessibility-first UI</li>
+                    <li>Continuous delivery and observability</li>
+                </ul>
             </div>
-            <div class="service-details"></div>
         </div>
+
         <div class="service">
-            <div class="service-title">
-                <div class="service-header">
-                    <h1>02</h1>
-                    <h2>Digital Strategy & SEO</h2>
+            <button class="service-toggle" aria-expanded="false">
+                <div class="section-list">
+                    <div class="list-item">
+                        <h1>02</h1>
+                        <h2>Enterprise Software Solutions</h2>
+                    </div>
                 </div>
-                <button class="drp-dwn-btn"></button>
+                <div class="chev" aria-hidden="true">+</div>
+            </button>
+            <div class="service-details" id="svc-2" aria-hidden="true">
+                <p>We design resilient enterprise systems that connect workflows, secure data, and automate business processes. Our solutions reduce manual overhead, improve compliance, and enable analytics to power smarter decisions — turning costly legacy systems into strategic assets.</p>
+                <ul>
+                    <li>System architecture & integration</li>
+                    <li>Data pipelines & analytics</li>
+                    <li>Role-based security & SSO</li>
+                    <li>Long-term platform support</li>
+                </ul>
             </div>
-            <div class="service-details"></div>
         </div>
+
         <div class="service">
-            <div class="service-title">
-                <div class="service-header">
-                    <h1>03</h1>
-                    <h2>Maintenance & Support</h2>
+            <button class="service-toggle" aria-expanded="false">
+                <div class="section-list">
+                    <div class="list-item">
+                        <h1>03</h1>
+                        <h2>Strategic Digital Consulting</h2>
+                    </div>
                 </div>
-                <button class="drp-dwn-btn"></button>
+                <div class="chev" aria-hidden="true">+</div>
+            </button>
+            <div class="service-details" id="svc-3" aria-hidden="true">
+                <p>We partner with leadership to define product strategy, validate market fit, and prioritize roadmaps. Our recommendations combine UX research, technical feasibility, and cost modelling so you invest confidently and accelerate measurable business outcomes.</p>
+                <ul>
+                    <li>Product discovery & roadmap planning</li>
+                    <li>UX research and prototyping</li>
+                    <li>Technical due diligence</li>
+                    <li>Go-to-market and growth advisory</li>
+                </ul>
             </div>
-            <div class="service-details"></div>
-        </div>
-        <div class="service">
-            <div class="service-title">
-                <div class="service-header">
-                    <h1>04</h1>
-                    <h2>System Integration</h2>
-                </div>
-                <button class="drp-dwn-btn"></button>
-            </div>
-            <div class="service-details"></div>
-        </div>
-        <div class="service">
-            <div class="service-title">
-                <div class="service-header">
-                    <h1>05</h1>
-                    <h2>E-Commerce Development</h2>
-                </div>
-                <button class="drp-dwn-btn"></button>
-            </div>
-            <div class="service-details"></div>
         </div>
     </section>
 
@@ -218,5 +241,31 @@
         <h1>SENYOSCO'S INC</h1>
         <p style="font-size: 0.8rem;">© 2025 Senyosco's Inc. All Rights Reserved.</p>
     </footer>
+    <script>
+        (function(){
+            const toggles = document.querySelectorAll('.service-toggle');
+            toggles.forEach((btn, idx) => {
+                const details = btn.nextElementSibling;
+                const chev = btn.querySelector('.chev');
+                btn.addEventListener('click', () => {
+                    const open = btn.getAttribute('aria-expanded') === 'true';
+                    btn.setAttribute('aria-expanded', String(!open));
+                    if (!open) {
+                        details.classList.add('open');
+                        details.setAttribute('aria-hidden','false');
+                        chev.classList.add('open');
+                    } else {
+                        details.classList.remove('open');
+                        details.setAttribute('aria-hidden','true');
+                        chev.classList.remove('open');
+                    }
+                });
+                // allow toggle with Enter/Space when focused
+                btn.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); btn.click(); }
+                });
+            });
+        })();
+    </script>
 </body>
 </html>

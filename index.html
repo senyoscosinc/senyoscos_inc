@@ -11,34 +11,10 @@
     <!-- Stylesheets -->
     <link rel="stylesheet" href="css/index.css" />
     <link rel="stylesheet" href="css/core.css" />
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const container = document.getElementById("loading-container");
-            let i = 0;
-            const interval = setInterval(() => {
-                if (i < 100) {
-                    container.innerHTML = `
-                        <h2>Initializing...</h2>
-                        <h2 class="counter">${i}%</h2>
-                    `;
-                    i++;
-                } else {
-                    container.innerHTML = `
-                        <h2>Redirecting...</h2>
-                    `;
-                    clearInterval(interval);
-                    setTimeout(function() {
-                        window.location.href = 'pages/home.html';
-                    }, 3000);
-                }
-            }, 70);
-        });
-    </script>
-    <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsenyoscos7509back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
-    <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+    <script src="js/loading.js"></script>
 </head>
 <body class="fade-in">
-    <!-- From Uiverse.io by PhyoTP --> 
+    <!-- Loading Animation -->
     <div class="socket">
         <div class="gel center-gel">
             <div class="hex-brick h1"></div>
@@ -227,20 +203,24 @@
         </div>
     </div>
 
+    <!-- Loading Text -->
     <div class="loading-container" id="loading-container">
         <p>Initializing...</p>
         <div class="loading-spinner"></div>
-        <p class="counter">0%</p>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
     </div>
-    
+
     <!-- Fallback link in case JavaScript is disabled -->
     <noscript>
         <div class="no-script-message">
-            <p>JavaScript is disabled. Please <a href="pages/homepage.html">click here</a> to continue to the homepage.</p>
+            <p>JavaScript is disabled. Please <a href="pages/home.html">click here</a> to continue to the homepage.</p>
         </div>
     </noscript>
 
-    <script src="js/animations.js"></script>
-    <script id="dhws-dataInjector" src="/public/dhws-data-injector.js"></script>
+    <!-- Scripts -->
+    <script defer src="js/animations.js"></script>
+    <script defer id="dhws-dataInjector" src="/public/dhws-data-injector.js"></script>
 </body>
 </html>

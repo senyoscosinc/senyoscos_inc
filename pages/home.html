@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Your central command for digital transformation. Access our live quote configurator, explore item-cards, and manage your project journey with Senyosco's comprehensive dashboard." />
     <!-- Title & Icon -->
-    <title>Senyosco's Inc - Homepage</title>
+    <title>Home - Senyosco's Inc.</title>
     <link rel="icon" href="../assets/images/logo.png">
     <!-- Styleshet -->
     <link rel="stylesheet" href="../css/core.css">
@@ -70,6 +70,8 @@
         <!-- Hero Img -->
         <img src="../assets/images/pexels-jplenio.jpg" alt="">
     </div>
+    
+
 
     <!-- Service Stacks Section -->
     <div class="section-alt-1">
@@ -103,6 +105,23 @@
                 <p>Your vision, our roadmap. We partner with you to analyze your challenges, define your technology strategy, and architect a solution designed for long-term growth and adaptability.</p>
                 <button>Learn More</button>
             </div>
+        </div>
+    </div>
+
+    <!-- Your Journey Section -->
+    <div class="journey-section">
+        <div class="header">
+            <h1>YOUR JOURNEY BEGINS WITH US</h1>
+            <p>We understand the common pain points businesses face when developing custom software solutions. Our expertise addresses these challenges head-on:</p>
+            <ul>
+                <li>Misaligned software that doesn’t fully support business workflows.</li>
+                <li>Difficulty translating business requirements into reliable technical solutions.</li>
+                <li>Scalability and performance issues as the business grows.</li>
+                <li>Security, compliance, and data integrity concerns.</li>
+                <li>Projects delayed by poor planning or unclear technical direction.</li>
+            </ul>
+            <p>From concept to deployment, we guide you through every step of your software development journey</p>
+            <a href="contact.html" class="get-started-desk">Get Started</a>
         </div>
     </div>
 
@@ -210,101 +229,17 @@
                 <div></div>
             </div>
             <div class="carousel-buttons">
-                <button><i class="fi fi-ts-angle-small-left"></i></button>
-                <button><i class="fi fi-ts-angle-double-small-right"></i></button>
+                <button>&leftarrow;</button>
+                <button>&rightarrow;</button>
             </div>
         </div>
         <script src="../js/animations.js"></script>
     </section>
 
-    <!-- Live Quote Configurator Section -->
-    <section class="section-alt-1" id="quote-configurator">
-        <!-- Live Quote Configurator Header -->
-        <div class="header">
-            <h1>OUR QUICK QUOTE GENERATOR</h1>
-            <p>Get instant project estimates with our intelligent quote calculator</p>
-        </div>
-        <!-- Quote configurator app -->
-        <div class="configurator">
-            <form id="quote-form" class="quote-form">
-                <!-- Project Type Selection -->
-                <div class="project-type-selector">
-                    <label>Select Your Project Type</label>
-                    <div class="project-type-grid">
-                        <div class="project-type">
-                            <div class="project-icon"></div>
-                            <p>Website</p>
-                        </div>
-                        <div class="project-type">
-                            <div class="project-icon"></div>
-                            <p>Web App</p>
-                        </div>
-                        <div class="project-type">
-                            <div class="project-icon"></div>
-                            <p>Mobile App</p>
-                        </div>
-                        <div class="project-type">
-                            <div class="project-icon"></div>
-                            <p>E-Commerce</p>
-                        </div>
-                        <div class="project-type">
-                            <div class="project-icon"></div>
-                            <p>Enterprise</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Features Selection -->
-                <div id="features-section" class="features-section">
-                    <label>Required Features</label>
-                    <div class="feature-options">
-                        <!-- Dynamically Updated -->
-                    </div>
-                </div>
-
-                <!-- Timeline -->
-                <div class="timeline">
-                    <div>
-                        <label>Timeline</label>
-                        <select name="timeline">
-                            <option value="rush">Rush (2-4 weeks) +25%</option>
-                            <option value="standard" selected>Standard (6-12 weeks)</option>
-                            <option value="flexible">Flexible (3-6 months) -10%</option>
-                        </select>
-                    </div>
-                </div>
-                <!-- Estimated Cost Display -->
-                <div class="estimated-cost">
-                    <h2 class="text-2xl font-bold text-white mb-2">Estimated Project Cost</h2>
-                    <h1>GHS 0.00</h1>
-                    <p>*Final pricing may vary based on detailed requirements</p>
-                </div>
-                <p>Want a more detailed and comprehensive quote? Request a callback</p>
-                <!-- Contact Information -->
-                <div class="callback">
-                    <div>
-                        <label>Name *</label>
-                        <input type="text" name="name" required placeholder="Enter your full name"/>
-                    </div>
-                    <div>
-                        <label>Phone *</label>
-                        <input type="tel" name="phone" required placeholder="Enter your phone number"/>
-                    </div>
-                    <div>
-                        <label>Email *</label>
-                        <input type="email" name="email" required placeholder="Enter your email address" />
-                    </div>
-                </div>
-                <button type="submit" class="cta-btn">
-                    Get Detailed Quote & Consultation
-                </button>
-            </form>
-        </div>
-        <script src="../js/configurator.js"></script>
-    </section>
+    
 
     <!-- Testimonials Section -->
-    <section class="section-alt-2">
+    <section class="section-alt-1">
         <!-- Testimonials Header -->
         <div class="header">
             <h1>WHAT OUR CLIENTS SAY</h1>
@@ -355,7 +290,7 @@
     </section>
 
     <!-- Blog Feed Preview -->
-    <section class="section-alt-1">
+    <section class="section-alt-2">
         <div class="header">
             <h1>LATEST INSIGHTS</h1>
             <p>Stay updated with the latest trends and insights in software development</p>
@@ -368,7 +303,7 @@
                 </div>
                 <div class="article-card-content">
                     <div class="article-card-stamp">
-                        <span class="bg-primary-500/20 text-primary-400 px-2 py-1 rounded text-xs font-medium">AI & ML</span>
+                        <span>AI & ML</span>
                         <span>Oct 8, 2025</span>
                     </div>
                     <h2>The Future of AI in Custom Software Development</h2>
@@ -413,7 +348,7 @@
     </section>
 
     <!-- Newsletter Signup -->
-    <section class="section-alt-2">
+    <section class="section-alt-1">
         <div class="header">
             <h1>STAY AHEAD OF THE CURVE</h1>
             <p>Get the latest insights, trends, and exclusive content delivered to your inbox</p>
@@ -459,7 +394,11 @@
             </div>
         </div>
         <h1>SENYOSCO'S INC</h1>
-        <p style="font-size: 0.8rem;">© 2025 Senyosco's Inc. All Rights Reserved.</p>
+        <p class="subscript" style="font-size: 1.8rem;">© 2025 Senyosco's Inc. All Rights Reserved.</p>
+        <script>
+            year = new Date().getFullYear();
+            document.querySelector('.subscript').innerText = `© ${year} Senyosco's Inc. All Rights Reserved.`;
+        </script>
     </footer>
 </body>
 </html>
